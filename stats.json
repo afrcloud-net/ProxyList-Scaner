@@ -1,8 +1,8 @@
 {
-  "failed": 24124,
-  "success": 876,
+  "failed": 24128,
+  "success": 872,
   "total": 25000,
-  "successRate": "3.50%",
-  "countriesCount": 54,
-  "timestamp": "2026-12-16T16:46:39.871Z"
+  "successRate": "3.49%",
+  "countriesCount": 55,
+  "timestamp": "2026-12-16T23:53:10.551Z"
 }
